@@ -1,7 +1,7 @@
 "use client";
 
-import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis, Tooltip } from 'recharts';
-import { ChartTooltipContent } from '@/components/ui/chart';
+import { Bar, BarChart, XAxis, YAxis, Tooltip } from 'recharts';
+import { ChartContainer, ChartTooltipContent, type ChartConfig } from '@/components/ui/chart';
 
 const data = [
   { name: 'Mon', tasks: 4 },
@@ -13,10 +13,17 @@ const data = [
   { name: 'Sun', tasks: 1 },
 ];
 
+const chartConfig = {
+    tasks: {
+        label: 'Tasks',
+        color: 'hsl(var(--primary))',
+    },
+} satisfies ChartConfig;
+
 export function ProgressChart() {
   return (
-    <ResponsiveContainer width="100%" height={350}>
-      <BarChart data={data}>
+    <ChartContainer config={chartConfig} className="w-full h-[350px]">
+      <BarChart accessibilityLayer data={data}>
         <XAxis
           dataKey="name"
           stroke="#888888"
@@ -35,8 +42,8 @@ export function ProgressChart() {
             cursor={false}
             content={<ChartTooltipContent indicator="dot" />}
         />
-        <Bar dataKey="tasks" fill="hsl(var(--primary))" radius={[4, 4, 0, 0]} />
+        <Bar dataKey="tasks" fill="var(--color-tasks)" radius={[4, 4, 0, 0]} />
       </BarChart>
-    </ResponsiveContainer>
+    </ChartContainer>
   );
 }
