@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   icons: [
     {
       rel: 'icon',
-      url: "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='20' fill='%234ab7ff' /%3e%3cpath d='M50,25 V75 M50,25 L30,45 M50,25 L70,45' stroke='%23ffffff' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' /%3e%3c/svg%3e",
+      url: "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='20' fill='%234ab7ff' /%3e%3cpath fill='%23ffffff' d='M50 15, 60 30, 55 30, 55 50, 65 65, 65 70, 35 70, 35 65, 45 50, 45 30, 40 30z' /%3e%3c/svg%3e",
     },
   ],
 };
