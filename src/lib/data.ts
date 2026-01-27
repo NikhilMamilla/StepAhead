@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { BookOpen, Youtube, ClipboardCheck, Linkedin, Rocket, Trophy, FileText, Code2, Users, Lightbulb } from 'lucide-react';
+import { BookOpen, Youtube, ClipboardCheck, Linkedin, Rocket, Trophy, FileText, Code2, Users, Lightbulb, Code, Database, BrainCircuit, Cpu } from 'lucide-react';
 import { PlaceHolderImages } from './placeholder-images';
 
 export type Resource = {
@@ -333,3 +333,47 @@ export const resourcesData: ResourceLink[] = [
         category: 'Career'
     }
 ]
+
+export type RoadmapStage = {
+  id: string;
+  title: string;
+  subtitle: string;
+  icon: LucideIcon;
+  semesters: number[];
+  iconBgClass: string;
+};
+
+export const roadmapStages: RoadmapStage[] = [
+  {
+    id: 'foundation',
+    title: 'Sem 1-2',
+    subtitle: 'Foundation',
+    icon: Code,
+    semesters: [1, 2],
+    iconBgClass: 'bg-chart-2',
+  },
+  {
+    id: 'core-skills',
+    title: 'Sem 3-4',
+    subtitle: 'Core Skills',
+    icon: Database,
+    semesters: [3, 4],
+    iconBgClass: 'bg-primary',
+  },
+  {
+    id: 'specialization',
+    title: 'Sem 5-6',
+    subtitle: 'Specialization',
+    icon: BrainCircuit,
+    semesters: [5, 6],
+    iconBgClass: 'bg-accent',
+  },
+  {
+    id: 'industry-ready',
+    title: 'Sem 7-8',
+    subtitle: 'Industry Ready',
+    icon: Cpu,
+    semesters: [7, 8],
+    iconBgClass: 'bg-chart-1',
+  },
+];
