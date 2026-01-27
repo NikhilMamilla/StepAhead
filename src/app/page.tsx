@@ -42,8 +42,8 @@ export default function Home() {
 
           <div className="relative z-10 container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="inline-flex items-center rounded-full py-1 px-4 text-sm mb-6 bg-primary/10 text-primary border border-primary/20">
-                <Rocket className="mr-2 h-4 w-4 text-primary" />
+              <div className="inline-flex items-center rounded-full py-1 px-4 text-sm mb-6 bg-primary text-primary-foreground">
+                <Rocket className="mr-2 h-4 w-4" />
                 Launch Your Tech Career With Confidence
               </div>
               <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tighter mb-6 text-foreground">
