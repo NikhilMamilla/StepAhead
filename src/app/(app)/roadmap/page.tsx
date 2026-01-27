@@ -16,7 +16,7 @@ export default function RoadmapPage() {
   return (
     <>
       <PageHeader
-        title="Your CSE Roadmap"
+        title="Your Learning Roadmap"
         description="A semester-wise guide from fundamentals to advanced topics."
       />
       <Accordion type="single" collapsible defaultValue="item-1" className="w-full space-y-4">
