@@ -1,10 +1,10 @@
 import type { LucideIcon } from 'lucide-react';
-import { BookOpen, Youtube, ClipboardCheck, Linkedin, Rocket, Trophy, FileText, Code2, Users, Lightbulb, Code, Database, BrainCircuit, Cpu } from 'lucide-react';
+import { BookOpen, Youtube, ClipboardCheck, Linkedin, Rocket, Trophy, FileText, Code2, Users, Lightbulb, Code, Database, BrainCircuit, Cpu, Link2 } from 'lucide-react';
 import { PlaceHolderImages } from './placeholder-images';
 
 export type Resource = {
   title: string;
-  type: 'Video' | 'Documentation' | 'Task';
+  type: 'Video' | 'Documentation' | 'Task' | 'Platform';
   Icon: LucideIcon;
   url: string;
   isCompleted: boolean;
@@ -26,186 +26,199 @@ export type Semester = {
 export const roadmapData: Semester[] = [
   {
     id: 1,
-    title: 'Semester 1: Foundations of Programming',
+    title: 'Semester 1: Coding Logic & Web Basics',
     description: 'Start your journey with the basics of programming and problem-solving.',
     modules: [
       {
-        title: 'Introduction to C++',
-        description: 'Learn the syntax, data structures, and basic algorithms.',
+        title: 'Coding Logic (C Path)',
+        description: 'Master loops, recursion, and memory basics with C.',
         resources: [
-          { title: 'C++ Tutorial for Beginners', type: 'Video', Icon: Youtube, url: '#', isCompleted: true },
-          { title: 'GeeksforGeeks C++ Guide', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: true },
-          { title: 'Solve 5 Easy Problems on HackerRank', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Apna College C Tutorial', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=irqbmMNs2Bo', isCompleted: true },
+          { title: 'Jenny’s Lectures C Playlist', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=EjavYOFoJJ0&list=PLdo5W4Nhv31a8UcMN9-35ghv8qyFWD9_S', isCompleted: false },
         ],
       },
       {
-        title: 'Data Structures & Algorithms (DSA)',
-        description: 'Understand fundamental data structures like Arrays, Strings, and Linked Lists.',
+        title: 'Coding Logic (Python Path)',
+        description: 'Master loops, recursion, data types, and memory basics with Python.',
         resources: [
-          { title: 'Intro to Data Structures', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'MDN Web Docs on Arrays', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+            { title: 'Apna College Python Tutorial', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=gfDE2a7MKjA', isCompleted: false },
+            { title: 'W3Schools Python Docs', type: 'Documentation', Icon: BookOpen, url: 'https://www.w3schools.com/python/', isCompleted: false },
+            { title: 'Python.org Official Docs', type: 'Documentation', Icon: BookOpen, url: 'https://docs.python.org/3/tutorial/', isCompleted: false },
+        ],
+      },
+      {
+        title: 'Web Basics',
+        description: 'Learn HTML, CSS, & JS to build your personal portfolio.',
+        resources: [
+          { title: 'W3Schools Web Dev', type: 'Documentation', Icon: BookOpen, url: 'https://www.w3schools.com/', isCompleted: false },
+          { title: 'Apna College Web Dev Playlist', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=HcOc7P5BMi4&list=PLfqMhTWNBTe0PY9xunOzsP5kmYIz2Hu7i', isCompleted: false },
         ],
       },
     ],
   },
   {
     id: 2,
-    title: 'Semester 2: Web Development Fundamentals',
+    title: 'Semester 2: DSA & Professional Setup',
     description: 'Dive into the world of web development with HTML, CSS, and JavaScript.',
     modules: [
-      {
-        title: 'HTML & CSS',
-        description: 'Learn the building blocks of web pages.',
+       {
+        title: 'Version Control',
+        description: 'Master Git & GitHub for code collaboration.',
         resources: [
-          { title: 'HTML & CSS Full Course', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'MDN HTML Introduction', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
-          { title: 'Build a Personal Portfolio Website', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Git & GitHub Tutorial', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=Ez8F0nW6S-w', isCompleted: false },
         ],
       },
       {
-        title: 'JavaScript Basics',
-        description: 'Learn the most popular programming language for the web.',
+        title: 'DSA Phase 1',
+        description: 'Start Striver’s A-Z Sheet (Patterns, Math, STL/Collections).',
         resources: [
-          { title: 'JavaScript for Beginners', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Eloquent JavaScript', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+          { title: 'Striver’s A2Z DSA Sheet', type: 'Task', Icon: ClipboardCheck, url: 'https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z', isCompleted: false },
+        ],
+      },
+       {
+        title: 'Networking Setup',
+        description: 'Create profiles on essential coding and professional platforms.',
+        resources: [
+          { title: 'CodeChef Signup Guide', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=WiI2Pmi86Oc', isCompleted: false },
+          { title: 'LeetCode Signup Guide', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=Nx4bvwU0DqE', isCompleted: false },
+          { title: 'LinkedIn Setup Guide', type: 'Documentation', Icon: Linkedin, url: 'https://www.linkedin.com/help/linkedin/answer/a507663', isCompleted: false },
         ],
       },
     ],
   },
   {
     id: 3,
-    title: 'Semester 3: Intermediate Programming & Frameworks',
+    title: 'Semester 3: Full-Stack & Core CS',
     description: 'Go beyond the basics with OOP and modern JavaScript frameworks.',
     modules: [
       {
-        title: 'Object-Oriented Programming (OOP)',
-        description: 'Learn about classes, objects, inheritance, and polymorphism.',
+        title: 'Full-Stack Development',
+        description: 'Learn the MERN stack (Node.js, Express, MongoDB).',
         resources: [
-          { title: 'OOP in C++', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'OOP Concepts', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+           { title: 'Explore MERN Stack', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
       {
-        title: 'Introduction to React',
-        description: 'Get started with the most popular front-end library.',
+        title: 'Core CS',
+        description: 'Study Operating Systems, DBMS, and SQL (Joins, Indexing).',
         resources: [
-          { title: 'React Official Tutorial', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Build a Simple To-Do App', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Learn Operating Systems', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+           { title: 'Learn DBMS & SQL', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
     ],
   },
   {
     id: 4,
-    title: 'Semester 4: Advanced DSA & Backend',
+    title: 'Semester 4: AI/ML & Advanced DSA',
     description: 'Tackle complex data structures and build server-side applications.',
     modules: [
       {
-        title: 'Advanced Data Structures',
-        description: 'Learn about Trees, Graphs, Heaps, and their applications.',
+        title: 'AI/ML Basics',
+        description: 'Learn Python, NumPy, Pandas, and Scikit-Learn.',
         resources: [
-          { title: 'Graph Theory', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Practice Graph Problems', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Explore AI/ML with Python', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
       {
-        title: 'Backend with Node.js & Express',
-        description: 'Build REST APIs and handle server-side logic.',
+        title: 'DSA Phase 2',
+        description: 'Master Arrays, Linked Lists, Stacks, Queues, and Trees.',
         resources: [
-          { title: 'Node.js Crash Course', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Build a REST API for a Blog', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Practice DSA Phase 2', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+        ],
+      },
+      {
+        title: 'Proof of Work',
+        description: 'Participate in Hackathons and create version 1 of your resume.',
+        resources: [
+           { title: 'Find a Hackathon', type: 'Task', Icon: Trophy, url: '#', isCompleted: false },
+            { title: 'Draft Your Resume', type: 'Task', Icon: FileText, url: '#', isCompleted: false },
         ],
       },
     ],
   },
   {
     id: 5,
-    title: 'Semester 5: Databases & Software Engineering',
+    title: 'Semester 5: Advanced DSA & Professionalism',
     description: 'Learn to manage data and follow professional software development practices.',
     modules: [
       {
-        title: 'Databases (SQL & NoSQL)',
-        description: 'Understand relational and non-relational databases.',
+        title: 'Advanced DSA',
+        description: 'Dive into Graphs, Dynamic Programming, and Tries.',
         resources: [
-          { title: 'SQL for Beginners', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'MongoDB Crash Course', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
+          { title: 'Learn Graph Algorithms', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+           { title: 'Learn Dynamic Programming', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
       {
-        title: 'Version Control with Git',
-        description: 'Master Git and GitHub for collaboration.',
+        title: 'Professionalism',
+        description: 'Practice with mock interviews and aptitude training.',
         resources: [
-          { title: 'Git & GitHub for Beginners', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Contribute to an Open Source Project', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Practice Mock Interviews', type: 'Task', Icon: Users, url: '#', isCompleted: false },
         ],
       },
     ],
   },
   {
     id: 6,
-    title: 'Semester 6: Specializations',
+    title: 'Semester 6: Advanced AI & Minor Project',
     description: 'Choose a specialization path like AI/ML or advanced web development.',
     modules: [
       {
-        title: 'Introduction to AI/ML',
-        description: 'Learn the fundamentals of Machine Learning and AI.',
+        title: 'Advanced AI',
+        description: 'Explore Deep Learning and Natural Language Processing (NLP).',
         resources: [
-          { title: 'Machine Learning by Andrew Ng', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Build a Simple Classifier', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Learn Deep Learning', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+           { title: 'Learn NLP', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
       {
-        title: 'Full-stack Frameworks',
-        description: 'Dive deep into frameworks like Next.js or the MERN stack.',
+        title: 'Minor Project',
+        description: 'Build and deploy a real-world application.',
         resources: [
-          { title: 'Next.js 14 Tutorial', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Build a full-stack social media app', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Build a Minor Project', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
         ],
       },
     ],
   },
   {
     id: 7,
-    title: 'Semester 7: Advanced Topics & System Design',
+    title: 'Semester 7: Soft Skills & Revision',
     description: 'Learn about designing scalable systems and advanced computer science concepts.',
     modules: [
       {
-        title: 'System Design',
-        description: 'Understand the principles of designing large-scale systems.',
+        title: 'Soft Skills',
+        description: 'Focus on Group Discussions, presentation, and communication skills.',
         resources: [
-          { title: 'System Design Interview Course', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Grokking the System Design Interview', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+          { title: 'Improve Communication Skills', type: 'Task', Icon: Users, url: '#', isCompleted: false },
         ],
       },
       {
-        title: 'Cloud Computing',
-        description: 'Get an introduction to cloud platforms like AWS, GCP, or Azure.',
+        title: 'Review',
+        description: 'Revise all your Core CS and DSA concepts.',
         resources: [
-          { title: 'AWS in 100 Seconds', type: 'Video', Icon: Youtube, url: '#', isCompleted: false },
-          { title: 'Deploy an application on a cloud provider', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Revise Core CS & DSA', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
         ],
       },
     ],
   },
   {
     id: 8,
-    title: 'Semester 8: Career Prep & Capstone Project',
+    title: 'Semester 8: The Placement Finish Line',
     description: 'Prepare for the job market and build a significant project.',
     modules: [
       {
-        title: 'Interview Preparation',
-        description: 'Practice coding challenges and prepare for behavioral interviews.',
+        title: 'Final Launch',
+        description: 'Participate in placement drives, ask for referrals, and polish your LinkedIn.',
         resources: [
-          { title: 'Top 50 LeetCode Questions', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
-          { title: 'Behavioral Interview Prep Guide', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+          { title: 'Apply for Jobs', type: 'Task', Icon: Rocket, url: '#', isCompleted: false },
         ],
       },
       {
-        title: 'Capstone Project',
-        description: 'Build a substantial project to showcase your skills.',
+        title: 'Major Project',
+        description: 'Build a substantial project to showcase your proof-of-work.',
         resources: [
-          { title: 'Define your capstone project scope', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
-          { title: 'Present your project demo', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
+          { title: 'Complete Major Project', type: 'Task', Icon: ClipboardCheck, url: '#', isCompleted: false },
         ],
       },
     ],
@@ -347,7 +360,7 @@ export const roadmapStages: RoadmapStage[] = [
   {
     id: 'foundation',
     title: 'Sem 1-2',
-    subtitle: 'Foundation',
+    subtitle: 'The "Digital Builder" Foundation',
     icon: Code,
     semesters: [1, 2],
     iconBgClass: 'bg-chart-2',
@@ -355,7 +368,7 @@ export const roadmapStages: RoadmapStage[] = [
   {
     id: 'core-skills',
     title: 'Sem 3-4',
-    subtitle: 'Core Skills',
+    subtitle: 'The "Internship-Ready" Powerhouse',
     icon: Database,
     semesters: [3, 4],
     iconBgClass: 'bg-primary',
@@ -363,7 +376,7 @@ export const roadmapStages: RoadmapStage[] = [
   {
     id: 'specialization',
     title: 'Sem 5-6',
-    subtitle: 'Specialization',
+    subtitle: 'The "Specialized Engineer" Phase',
     icon: BrainCircuit,
     semesters: [5, 6],
     iconBgClass: 'bg-accent',
@@ -371,7 +384,7 @@ export const roadmapStages: RoadmapStage[] = [
   {
     id: 'industry-ready',
     title: 'Sem 7-8',
-    subtitle: 'Industry Ready',
+    subtitle: 'The "Placement" Finish Line',
     icon: Cpu,
     semesters: [7, 8],
     iconBgClass: 'bg-chart-1',
