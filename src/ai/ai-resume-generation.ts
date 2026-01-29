@@ -8,8 +8,8 @@
  * - ResumeOutput - The return type for the generateResume function.
  */
 
-import {ai} from '@/ai/genkit';
-import {z} from 'genkit';
+import { ai } from '@/ai/genkit';
+import { z } from 'genkit';
 
 const ResumeInputSchema = z.object({
   template: z
@@ -37,8 +37,8 @@ export async function generateResume(input: ResumeInput): Promise<ResumeOutput> 
 
 const resumePrompt = ai.definePrompt({
   name: 'resumePrompt',
-  input: {schema: ResumeInputSchema},
-  output: {schema: ResumeOutputSchema},
+  input: { schema: ResumeInputSchema },
+  output: { schema: ResumeOutputSchema },
   prompt: `You are an AI resume builder. You will generate a resume in markdown format based on the provided template, GitHub profile, coding profiles, and additional details.
 
 Template:
@@ -61,7 +61,42 @@ const generateResumeFlow = ai.defineFlow(
     outputSchema: ResumeOutputSchema,
   },
   async input => {
-    const {output} = await resumePrompt(input);
+    const { output } = await resumePrompt(input);
+    return output!;
+  }
+);
+
+const RefineInputSchema = z.object({
+  section: z.string().describe('The name of the resume section (e.g., Summary, Experience).'),
+  content: z.string().describe('The current content of the section.'),
+});
+
+const RefineOutputSchema = z.object({
+  refinedContent: z.string().describe('The refined, professional version of the content.'),
+});
+
+const refinePrompt = ai.definePrompt({
+  name: 'refineResumeSectionPrompt',
+  input: { schema: RefineInputSchema },
+  output: { schema: RefineOutputSchema },
+  prompt: `You are an expert resume writer. Refine the following {{section}} content for a professional student resume.
+  Make it professional, action-oriented, and highlight key achievements. Keep it concise but impactful.
+
+  Current Content:
+  {{content}}
+
+  Generate the refined version:
+  `,
+});
+
+export const refineSection = ai.defineFlow(
+  {
+    name: 'refineSection',
+    inputSchema: RefineInputSchema,
+    outputSchema: RefineOutputSchema,
+  },
+  async input => {
+    const { output } = await refinePrompt(input);
     return output!;
   }
 );

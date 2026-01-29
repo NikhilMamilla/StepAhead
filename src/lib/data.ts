@@ -41,9 +41,9 @@ export const roadmapData: Semester[] = [
         title: 'Coding Logic (Python Path)',
         description: 'Master loops, recursion, data types, and memory basics with Python.',
         resources: [
-            { title: 'Apna College Python Tutorial', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=gfDE2a7MKjA', isCompleted: false },
-            { title: 'W3Schools Python Docs', type: 'Documentation', Icon: BookOpen, url: 'https://www.w3schools.com/python/', isCompleted: false },
-            { title: 'Python.org Official Docs', type: 'Documentation', Icon: BookOpen, url: 'https://docs.python.org/3/tutorial/', isCompleted: false },
+          { title: 'Apna College Python Tutorial', type: 'Video', Icon: Youtube, url: 'https://www.youtube.com/watch?v=gfDE2a7MKjA', isCompleted: false },
+          { title: 'W3Schools Python Docs', type: 'Documentation', Icon: BookOpen, url: 'https://www.w3schools.com/python/', isCompleted: false },
+          { title: 'Python.org Official Docs', type: 'Documentation', Icon: BookOpen, url: 'https://docs.python.org/3/tutorial/', isCompleted: false },
         ],
       },
       {
@@ -61,7 +61,7 @@ export const roadmapData: Semester[] = [
     title: 'Semester 2: DSA & Professional Setup',
     description: 'Dive into the world of web development with HTML, CSS, and JavaScript.',
     modules: [
-       {
+      {
         title: 'Version Control',
         description: 'Master Git & GitHub for code collaboration.',
         resources: [
@@ -75,7 +75,7 @@ export const roadmapData: Semester[] = [
           { title: 'Striver’s A2Z DSA Sheet', type: 'Task', Icon: ClipboardCheck, url: 'https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z', isCompleted: false },
         ],
       },
-       {
+      {
         title: 'Networking Setup',
         description: 'Create profiles on essential coding and professional platforms.',
         resources: [
@@ -95,7 +95,7 @@ export const roadmapData: Semester[] = [
         title: 'Full-Stack Development',
         description: 'Learn the MERN stack (Node.js, Express, MongoDB).',
         resources: [
-           { title: 'Explore MERN Stack', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+          { title: 'Explore MERN Stack', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
       {
@@ -103,7 +103,7 @@ export const roadmapData: Semester[] = [
         description: 'Study Operating Systems, DBMS, and SQL (Joins, Indexing).',
         resources: [
           { title: 'Learn Operating Systems', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
-           { title: 'Learn DBMS & SQL', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+          { title: 'Learn DBMS & SQL', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
     ],
@@ -131,8 +131,8 @@ export const roadmapData: Semester[] = [
         title: 'Proof of Work',
         description: 'Participate in Hackathons and create version 1 of your resume.',
         resources: [
-           { title: 'Find a Hackathon', type: 'Task', Icon: Trophy, url: '#', isCompleted: false },
-            { title: 'Draft Your Resume', type: 'Task', Icon: FileText, url: '#', isCompleted: false },
+          { title: 'Find a Hackathon', type: 'Task', Icon: Trophy, url: '#', isCompleted: false },
+          { title: 'Draft Your Resume', type: 'Task', Icon: FileText, url: '#', isCompleted: false },
         ],
       },
     ],
@@ -147,7 +147,7 @@ export const roadmapData: Semester[] = [
         description: 'Dive into Graphs, Dynamic Programming, and Tries.',
         resources: [
           { title: 'Learn Graph Algorithms', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
-           { title: 'Learn Dynamic Programming', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+          { title: 'Learn Dynamic Programming', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
       {
@@ -169,7 +169,7 @@ export const roadmapData: Semester[] = [
         description: 'Explore Deep Learning and Natural Language Processing (NLP).',
         resources: [
           { title: 'Learn Deep Learning', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
-           { title: 'Learn NLP', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
+          { title: 'Learn NLP', type: 'Documentation', Icon: BookOpen, url: '#', isCompleted: false },
         ],
       },
       {
@@ -233,6 +233,7 @@ export type Project = {
   techStack: string[];
   imageUrl: string;
   imageHint: string;
+  githubUrl: string;
 };
 
 export const projectsData: Project[] = [
@@ -244,6 +245,7 @@ export const projectsData: Project[] = [
     techStack: ['React', 'Tailwind CSS', 'Local Storage'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-idea-1')?.imageUrl || '',
     imageHint: PlaceHolderImages.find((img) => img.id === 'project-idea-1')?.imageHint || '',
+    githubUrl: 'https://github.com',
   },
   {
     id: 'p2',
@@ -253,6 +255,7 @@ export const projectsData: Project[] = [
     techStack: ['Next.js', 'Prisma', 'PostgreSQL', 'Chart.js'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-idea-3')?.imageUrl || '',
     imageHint: PlaceHolderImages.find((img) => img.id === 'project-idea-3')?.imageHint || '',
+    githubUrl: 'https://github.com',
   },
   {
     id: 'p3',
@@ -262,6 +265,7 @@ export const projectsData: Project[] = [
     techStack: ['Next.js', 'Stripe', 'Firebase', 'GraphQL'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-idea-4')?.imageUrl || '',
     imageHint: PlaceHolderImages.find((img) => img.id === 'project-idea-4')?.imageHint || '',
+    githubUrl: 'https://github.com',
   },
 ];
 
@@ -270,81 +274,109 @@ export type CareerTool = {
   description: string;
   Icon: LucideIcon;
   url: string;
+  category: 'AI Boosters' | 'Professional Presence' | 'Networking';
+  isComingSoon?: boolean;
 };
 
 export const careerToolsData: CareerTool[] = [
   {
-    title: 'LinkedIn Profile Optimization',
-    description: 'A complete guide to creating a standout LinkedIn profile that attracts recruiters.',
-    Icon: Linkedin,
-    url: '#',
+    title: 'AI Resume Builder',
+    description: 'Create a stunning, industry-ready resume in minutes using our AI-powered refinement tool.',
+    Icon: FileText,
+    url: '/resume-builder',
+    category: 'AI Boosters',
   },
   {
-    title: 'Hackathon Participation Guide',
-    description: 'Learn how to find, prepare for, and win your first hackathon.',
+    title: 'ATS Resume Checker',
+    description: 'Optimize your resume for Applicant Tracking Systems to increase your shortlisting chances.',
+    Icon: ClipboardCheck,
+    url: '#',
+    category: 'AI Boosters',
+    isComingSoon: true,
+  },
+  {
+    title: 'Cold Email Generator',
+    description: 'Generate high-converting networking and referral emails tailored to your target company.',
     Icon: Rocket,
     url: '#',
+    category: 'AI Boosters',
+    isComingSoon: true,
   },
   {
-    title: 'Mastering Technical Interviews',
-    description: 'Tips and tricks for cracking technical interviews at top tech companies.',
+    title: 'LinkedIn Optimization',
+    description: 'A complete guide to creating a standout LinkedIn profile that attracts top recruiters.',
+    Icon: Linkedin,
+    url: '#',
+    category: 'Professional Presence',
+  },
+  {
+    title: 'Mastering Interviews',
+    description: 'Master the art of technical and HR interviews with our expert tips and common Q&A.',
     Icon: Trophy,
     url: '#',
+    category: 'Professional Presence',
+  },
+  {
+    title: 'Networking Essentials',
+    description: 'Learn how to find, prepare for, and win your first hackathon or tech meetup.',
+    Icon: Users,
+    url: '#',
+    category: 'Networking',
   },
 ];
 
 
 export type ResourceLink = {
-    title: string;
-    description: string;
-    Icon: LucideIcon;
-    url: string;
-    category: 'DSA' | 'Web Dev' | 'AI/ML' | 'Career';
+  title: string;
+  description: string;
+  Icon: LucideIcon;
+  url: string;
+  category: 'DSA' | 'Web Dev' | 'AI/ML' | 'Career';
 }
 
 export const resourcesData: ResourceLink[] = [
-    {
-        title: 'GeeksforGeeks',
-        description: 'The ultimate resource for DSA, interview preparation, and programming knowledge.',
-        Icon: Code2,
-        url: 'https://www.geeksforgeeks.org/',
-        category: 'DSA'
-    },
-    {
-        title: 'MDN Web Docs',
-        description: 'Comprehensive documentation for web standards including HTML, CSS, and JavaScript.',
-        Icon: BookOpen,
-        url: 'https://developer.mozilla.org/',
-        category: 'Web Dev'
-    },
-    {
-        title: 'freeCodeCamp',
-        description: 'Learn to code for free. Build projects. Earn certifications.',
-        Icon: Code2,
-        url: 'https://www.freecodecamp.org/',
-        category: 'Web Dev'
-    },
-    {
-        title: 'ChatGPT',
-        description: 'AI-powered chatbot to help you with coding questions, debugging, and learning.',
-        Icon: Lightbulb,
-        url: 'https://chat.openai.com/',
-        category: 'AI/ML'
-    },
-    {
-        title: 'Hugging Face',
-        description: 'The AI community building the future. Find models, datasets, and more.',
-        Icon: Users,
-        url: 'https://huggingface.co/',
-        category: 'AI/ML'
-    },
-    {
-        title: 'LinkedIn',
-        description: 'Build your professional network and find job opportunities.',
-        Icon: Linkedin,
-        url: 'https://www.linkedin.com/',
-        category: 'Career'
-    }
+  {
+    title: 'GeeksforGeeks',
+    description: 'The ultimate resource for DSA, interview preparation, and programming knowledge.',
+    Icon: Code2,
+    url: 'https://www.geeksforgeeks.org/',
+    category: 'DSA'
+  },
+  {
+    title: 'MDN Web Docs',
+    description: 'Comprehensive documentation for web standards including HTML, CSS, and JavaScript.',
+    Icon: BookOpen,
+    url: 'https://developer.mozilla.org/',
+    category: 'Web Dev'
+  },
+  {
+    title: 'freeCodeCamp',
+    description: 'Learn to code for free. Build projects. Earn certifications.',
+    Icon: Code2,
+    url: 'https://www.freecodecamp.org/',
+    category: 'Web Dev'
+  },
+  {
+    title: 'ChatGPT',
+    description: 'AI-powered chatbot to help you with coding questions, debugging, and learning.',
+    Icon: Lightbulb,
+    url: 'https://chat.openai.com/',
+    category: 'AI/ML'
+  },
+  {
+    title: 'Hugging Face',
+    description: 'The AI community building the future. Find models, datasets, and more.',
+    Icon: Users,
+    url: 'https://huggingface.co/',
+    category: 'AI/ML'
+  },
+  {
+    title: 'LinkedIn',
+    description: 'Build your professional network and find job opportunities.',
+    Icon: Linkedin,
+    url: 'https://www.linkedin.com/',
+    category: 'Career'
+  }
 ]
 
 export type RoadmapStage = {
